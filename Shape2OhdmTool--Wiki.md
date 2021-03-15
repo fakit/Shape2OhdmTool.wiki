@@ -50,7 +50,71 @@ After the first part of the upload process has been carried out, the configurati
  
 ****
 
+`
+DB_USER = postgres
 
+DB_PASS = root
+
+DB_NAME = ohdm
+
+DB_HOST = localhost
+
+SCHEME_TEMP = temp
+
+SCHEME_TEST = test
+
+SCHEME_CACHE = intermediateosm
+
+DB_GEO_USER=geoserver
+
+DB_HOST_OHDM = localhost
+
+DB_PORT_OHDM = 5432
+
+DB_USER_OHDM = postgres
+
+DB_PASS_OHDM = root
+
+DB_NAME_INTERMEDIATE =ohdm
+
+DB_NAME_OHDM = ohdm
+
+SCHEME_OHDM = ohdm
+
+SCHEME_INTERMEDIATE = intermediateosm
+
+GID=gid
+
+GEOM=geom
+
+COLUMNVALIDSINCEDAY=23
+
+COLUMNVALIDSINCEMONTH=09
+
+COLUMNVALIDSINCEYEAR=1930
+
+COLUMNVALIDUNTILDAY=07
+
+COLUMNVALIDUNTILMONTH=07
+
+COLUMNVALIDUNTILYEAR=2017
+
+VALIDSINCE=12-04-1999
+
+VALIDUNTIL=12-04-2022
+
+CLASSIFICATION_ID=13
+
+JDBC_DRIVER_PATH= C:\dev\ohdm\postgresql-42.1.1.jar
+
+OHDM_CONVERTER_PATH=C:\dev\ohdm\OHDMConverter.jar
+
+TABLENAME=20210307214941
+
+SHP_TO_PGSQL_FILE_PATH = C:\Program Files\PostgreSQL\9.6\bin\shp2pgsql.exe
+
+PGSQL_FILE_PATH = C:\Program Files\PostgreSQL\9.6\bin\psql.exe
+`
 
 
 ## 2.	Step
