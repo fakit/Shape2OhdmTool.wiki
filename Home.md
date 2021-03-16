@@ -140,7 +140,7 @@ After the import comes “Importing Shape into Ohdm Database : DONE !"
 C:> echo% CATALINA_HOME%
 C:\Program Files (x86)\Apache Software Foundation\Tomcat 9.x;
 </code></pre>
-2.	Download the [release 1.0.0 of OhdmImportTool](https://github.com/OpenHistoricalDataMap/OHDMImportTool/releases/tag/V1.0.0) and load the .war file into the Tomcat Server.
+2.	Download the [release 1.0.0 of OhdmImportTool](https://github.com/OpenHistoricalDataMap/OHDMImportTool/releases/tag/V1.0.0) and load the .war file on the Tomcat Server.
 
 3.	Restart the Tomcat Webserver and launch [http://localhost:8080](http://localhost:8080)
 
