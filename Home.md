@@ -3,7 +3,7 @@
 
 ## Welcome to the Shape2OhdmTool!
 
-This tool allows you to import Shapefiles into a OHDM database. The user can upload Shape data from a selectet shapeData (as table) form intermediateohdm Schema (Import DB) to the ohmd schema (OHDM DB).
+This tool allows you to import Shapefiles into a OHDM database. The user can upload Shape data from a selectet shapeData (as table) form intermediateosm Schema (Import DB) to the ohmd schema (OHDM DB).
 
 
 ***
@@ -16,7 +16,7 @@ This software is under GPL 3.0 and can be found in the
 The Shape2OhdmTool is a further development of the OHDMImportTool .  The introduction to the further development is therefore the same as in the Wiki.
 
 ## Requirements
-In order to run this tool, the data must first be available in the intermediateohdm.
+In order to run this tool, the data must first be available in the intermediateosm.
 
 Therefore a small repetition of some system requirements to carry out the 1st step of the import process:
 
@@ -104,7 +104,7 @@ PGSQL_FILE_PATH = C:\Program Files\PostgreSQL\9.6\bin\psql.exe
 
 
 ## 2.	Step
-Here you can import the shapefile data into an Ohdm database. For this it must be ensured that the schema with the name: **intermediateosm **contains the desired table of the shapefile in the ohdm database.
+Here you can import the shapefile data into an Ohdm database. For this it must be ensured that the schema **intermediateosm** contains the desired table of the shapefile in the ohdm database.
 <pre><code>
 JDBC_DRIVER_PATH= C:\dev\ohdm\postgresql-42.1.1.jar
 OHDM_CONVERTER_PATH=C:\dev\ohdm\OHDMConverter.jar
@@ -153,7 +153,7 @@ C:\Program Files (x86)\Apache Software Foundation\Tomcat 9.x;
 ![Result Import to Ipmport DB](https://github.com/fakit/Shape2OhdmTool/blob/main/archives/result_import_sample.png)
  
 
-Here the shapefile is already in the intermediateohdm scheme.
+Here the shapefile is already in the intermediateosm scheme.
 
 If it fails, please see the paths in GenConfigs.
 After the first part of the upload process has been carried out, the configuration data is saved in 
